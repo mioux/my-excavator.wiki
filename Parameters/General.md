@@ -45,7 +45,7 @@ python -c "import encodings ; print (''.join(e + '\n' for e in sorted(set(encodi
 
 Example output for Fedora 34 with Python 3.9.5. You may not have all these encodings available with lower versions of Python, or with another OS :
 
-```
+```Text
 ascii
 base64_codec
 big5
