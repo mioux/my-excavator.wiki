@@ -18,4 +18,4 @@ Parameters can be sent to script by 3 ways :
 - Via environment variables
 - Via command-line option
 
-See [[Options|Options]] page for details
+See [Options](https://github.com/mioux/my-excavator/wiki/Options) page for details
