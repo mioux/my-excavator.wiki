@@ -10,7 +10,7 @@ There are 3 types of parameters
 
 - `general` parameters drives input and output data ([[details|General]])
 - `database` parameters contains all databases options ([[details|Database]])
-- `param-*` parameters are sent as SQL parameters (* is parameter's type: `int`, `double`, `datetime`, `string`) ([[Parameters|details]])
+- `param-*` parameters are sent as SQL parameters (* is parameter's type: `int`, `double`, `datetime`, `string`) ([[details|Parameters]])
 
 Parameters can be sent to script by 3 ways :
 
@@ -18,4 +18,4 @@ Parameters can be sent to script by 3 ways :
 - Via environment variables
 - Via command-line option
 
-See [[Options||Options]] page for details
+See [[Options|Options]] page for details
