@@ -19,4 +19,3 @@ Parameters can be sent to script by 3 ways :
 - Via command-line option
 
 See Option page for details
-
