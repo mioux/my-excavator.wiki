@@ -8,9 +8,9 @@ This engine can execute pre-hook scripts, and post-hook scripts (respectively, j
 
 There are 3 types of parameters
 
-- `general` parameters drives input and output data (details)
-- `database` parameters contains all databases options (details)
-- `param-*` parameters are sent as SQL parameters (* is parameter's type: `int`, `double`, `datetime`, `string`) (details)
+- `general` parameters drives input and output data ([[details|General]])
+- `database` parameters contains all databases options ([[details|Database]])
+- `param-*` parameters are sent as SQL parameters (* is parameter's type: `int`, `double`, `datetime`, `string`) ([[Parameters|details]])
 
 Parameters can be sent to script by 3 ways :
 
@@ -18,4 +18,4 @@ Parameters can be sent to script by 3 ways :
 - Via environment variables
 - Via command-line option
 
-See Option page for details
+See [[Options||Options]] page for details

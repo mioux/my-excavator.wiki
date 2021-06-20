@@ -4,7 +4,7 @@ Parameters are sent with types. All typed parameters will be checked before send
 
 There are only 4 types recognized by the script : `int`, `string`, `double` and `datetime`
 
-See Options page for a reminder on how to set parameters.
+See [[Options||Options]] page for a reminder on how to set parameters.
 
 |Parameter type|Format|Comment|
 |:--|:--|:--|
