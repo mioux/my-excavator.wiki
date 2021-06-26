@@ -20,7 +20,7 @@ Database options drives the Postgres options :
 |autocommit|Turns on or off autocommit.|`bool`|`False`|
 |tds_version|TDS protocol version to use.|`string`|`None`|
 
-For more informations, you can check [pymysql documentation](https://pymssql.readthedocs.io/en/stable/ref/pymssql.html).
+For more informations, you can check [pymssql documentation](https://pymssql.readthedocs.io/en/stable/ref/pymssql.html).
 
 ## Warning
 
