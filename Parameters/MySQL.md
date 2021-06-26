@@ -8,19 +8,19 @@ Database options drives the PyMySQL options :
 |:--|:--|:--|:--|
 |host|Host name or IP address to MySQL server.|`string`|`None`|
 |port|Port used for connection.|`int`|`0`|
-|user|MySQL user name|`string`|`None`|
+|user|MySQL username|`string`|`None`|
 |password|MySQL password. WARNING ! It is plaintext. You MUST protect it your way (by cyphering your hard disk, or by using key manager).|`string`|`None`|
 |database|Default database to connect.|`string`|`None`|
-|bind_address|If your client has multiple IPs, you can chose which one will be used (and thus which network interface will be used)|`string`|`None`|
+|bind_address|If your client has multiple IPs, you can choose which one will be used (and thus which network interface will be used)|`string`|`None`|
 |unix_socket|Un*x only. Connect MySQL through socket.|`string`|`None`|
 |read_timeout|Read timeout. Crashes if a SQL script takes more than `read_timeout` seconds to execute. `None` or `0` means unlimited.|`int`|`None`|
 |write_timeout|Write timeout. Crashes if a SQL script takes more than `read_timeout` seconds to execute. `None` or `0` means unlimited.|`int`|`None`|
-|charset|Charset used by your connection. See your server documentation for more informations (there is too many differences between versions)|`string`|Empty string|
-|sql_mode|Sets SQL_MODE for your connection. See your server documentation for more informations (there is too many differences between versions)|`string`|`None`|
-|read_default_file|Defines if your client will read `my.cnf` files. See your server documentation for more informations.|`string`|`False`|
-|conv|Conversion dictionary used instead of the default one. See [this page](https://pymysql.readthedocs.io/en/latest/modules/connections.html) for more informations.|`string`|`None`|
+|charset|Charset used by your connection. See your server documentation for more information (there is too many differences between versions)|`string`|Empty string|
+|sql_mode|Sets SQL_MODE for your connection. See your server documentation for more information (there is too many differences between versions)|`string`|`None`|
+|read_default_file|Defines if your client will read `my.cnf` files. See your server documentation for more information.|`string`|`False`|
+|conv|Conversion dictionary used instead of the default one. See [this page](https://pymysql.readthedocs.io/en/latest/modules/connections.html) for more information.|`string`|`None`|
 |use_unicode|Set if strings are treated as unicode.|`bool`|`True`|
-|client_flag|Set client flags. If one or more scripts must execute multiple queries, you MUST set this value to 65536. This value is a bitwise, if you want to enable multiple options, just add it. See next section for more informations.|`int`|`0`|
+|client_flag|Set client flags. If one or more scripts must execute multiple queries, you MUST set this value to 65536. This value is a bitwise, if you want to enable multiple options, just add it. See next section for more information.|`int`|`0`|
 |init_command|Run this SQL script before THE FIRST script.|`string`|`None`|
 |connect_timeout|Connection crashes if it takes more than `connect_timeout` seconds to complete. Value must be set between 1 and 31536000.|`int`|`10`|
 |ssl|DO NOT SET FOR NOW !|`string`|`None`|
@@ -32,12 +32,12 @@ Database options drives the PyMySQL options :
 |server_public_key|SHA256 authentication plugin public key value.|`string`|`None`|
 |binary_prefix|Adds a `b` prefix before bytes and bytearrays.|`bool`|`False`|
 
-For more informations, you can check [PyMySQL documentation](https://pymysql.readthedocs.io/en/latest/modules/connections.html).
+For more information, you can check [PyMySQL documentation](https://pymysql.readthedocs.io/en/latest/modules/connections.html).
 You can see that `ssl_*` options are not used. This is for backward compatibility with 0.9+ which is used by Debian 10 and 0.10+ used by CentOS/Redhat 8.
 
 ## Client flags
 
-Client flags are set via bitmask, but must be provided as decimal value. To enable 2 options, just add it.
+Client flags are set via bitmask, but must be provided as a decimal value. To enable 2 options, just add it.
 
 Launch this command to get available options (bash).
 
