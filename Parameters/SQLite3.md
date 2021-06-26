@@ -6,7 +6,7 @@ Database options drives the Postgres options :
 
 |Option|Usage|Format|Default|
 |:--|:--|:--|:--|
-|database|Either URI, filename or `:memory:`. URI can be used to add parameters to the connection (See: (link)[https://www.sqlite.org/uri.html]). If so, `uri` must be set to `True`|`string`|`:memory:`|
+|database|Either URI, filename or `:memory:`. URI can be used to add parameters to the connection (See: (link)[https://www.sqlite.org/uri.html]). If so, `uri` must be set to `True`.|`string`|`:memory:`|
 |timeout|Connection timeout, if the file is used by multiple processes.|`int`|`5`|
 |detect_types|Turns on type detection. 2 options are available (See: (link)[https://docs.python.org/3/library/sqlite3.html#sqlite3.PARSE_DECLTYPES] and next section). |`int`|`0`|
 |isolation_level|Set isolation level for connection. Value can be set in `DEFERRED`, `IMMEDIATE`, `EXCLUSIVE`. See (documentation)[https://docs.python.org/3/library/sqlite3.html#sqlite3.Connection.isolation_level] for more information.|`string`|`IMMEDIATE`|
