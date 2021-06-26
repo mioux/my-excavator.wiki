@@ -8,7 +8,7 @@ Options are composed of 3 items :
 
 ## In `config.ini`
 
-SECTION and NAME must be downcase. An option is defined as this :
+SECTION and NAME must be down case. An option is defined as this :
 
 ```INI
 [SECTION]
@@ -33,7 +33,7 @@ my_var=7
 
 ## Via environment variables
 
-SECTION and NAME can be uppercase. It will be downcased by the script. An environment variable is defined like this :
+SECTION and NAME can be uppercase. It will be down cased by the script. An environment variable is defined like this :
 
 ```Shell
 SECTION_NAME=VALUE
@@ -61,7 +61,7 @@ DATA_IN=/mnt/sqlfiles/ data_out=/mnt/outfiles/ ./my-excavator.py
 
 ## Via command-line option
 
-SECTION and NAME must be downcase. WARNING : variable names contains UNDERSCORE `_`, not dash `-` A command line option is defined like this :
+SECTION and NAME must be down case. WARNING : variable names contains UNDERSCORE `_`, not dash `-` A command line option is defined like this :
 
 ```Shell
 --SECTION-NAME=value
@@ -81,4 +81,4 @@ Options are read in this order :
 2. Environment variable
 3. Command line parameter
 
-Each redefinition overwrites previous value. If an option is provided multiple times, only the last one is kept.
+Each redefinition overwrites the previous value. If an option is provided multiple times, only the last one is kept.
