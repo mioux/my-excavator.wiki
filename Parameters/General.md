@@ -9,17 +9,18 @@ General options drives input and output files :
 |`prehooks`|Folder containing all scripts that will be executed BEFORE extraction. Scripts are executed in the same order your OS sorts files. Files must be executable to be launched (x mode in Un*x)|string|`hooks/prehook` (Un*x) or `hooks\prehook` (Windows)|
 |`posthooks`|Folder containing all scripts that will be executed AFTER extraction. Scripts are executed in the same order your OS sorts files. Files must be executable to be launched (x mode in Un*x)|string|`hooks/posthook` (Un*x) or `hooks\posthook` (Windows)|
 |`headers`|Defines if first line contains columns names.|boolean|True|
-|`output_format`|Defines `.csv` file format. See Available encoding for available formats. There is a script available to get list at the end of the document.|boolean|True|
+|`output_format`|Defines `.csv` file format. See Available encoding for available formats. There is a script available to get the list at the end of the document.|boolean|True|
 |`separator`|Defines separator for `.csv`. It is defined as `;` by default, as it is the most used separator I had to use.|string|`;`|
 |`quotechar`|Defines which character will be used to enclose values containing separator.|string|`"`|
-|`quote`|Defines when quotechar will be used. It is case insensitive.|`minimal`, `nonnumeric`, `all` or `none`|`minimal`|
+|`quote`|Defines when quotechar will be used. It is case-insensitive.|`minimal`, `nonnumeric`, `all` or `none`|`minimal`|
 |`end_line`|Defines lines separator.|string|`\n` (Un*x) or `\r\n` (Windows)|
+|`db_type`|Defines which driver my-excavator should use. Available options : `mysql`, `postgres`, `sql_server`|string|`\n` (Un*x) or `\r\n` (Windows)|
 
 ## Hooks behavior
 
 All executable files will be launched with current working directory (it will not change working directory for `prehooks` or `posthooks` before launch).
 
-ALL GENERAL and DATABASE options will be sent to hooks AS ENVIRONMENT VARIABLES even if it has been set cia another way. Params are NOT sent to hooks. All other environment variables are sent to hooks. All environment varables are sent UPPERCASE.
+ALL GENERAL and DATABASE options will be sent to hooks AS ENVIRONMENT VARIABLES, even if it has been set via another way. Params are NOT sent to hooks. All other environment variables are sent to hooks. All environment variables are sent UPPERCASE.
 
 Example with this call :
 
@@ -35,15 +36,15 @@ Example with this call :
 # ...
 ```
 
-## Available encodings
+## Available encoding
 
-To get available encodings, run this command :
+To get available encoding, run this command :
 
 ```Shell
 python -c "import encodings ; print (''.join(e + '\n' for e in sorted(set(encodings.aliases.aliases.values()))))"
 ```
 
-Example output for Fedora 34 with Python 3.9.5. You may not have all these encodings available with lower versions of Python, or with another OS :
+Example output for Fedora 34 with Python 3.9.5. You may not have all these encoding available with lower versions of Python, or with another OS :
 
 ```Text
 ascii
