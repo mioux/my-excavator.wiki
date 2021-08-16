@@ -2,7 +2,7 @@
 
 General.db_type must be set to `sqlite3`
 
-Database options drives the Postgres options :
+Database options drives the sqlite options :
 
 |Option|Usage|Format|Default|
 |:--|:--|:--|:--|
