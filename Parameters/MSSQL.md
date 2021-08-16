@@ -2,13 +2,13 @@
 
 General.db_type must be set to `mssql`
 
-Database options drives the Postgres options :
+Database options drives the mssqloptions :
 
 |Option|Usage|Format|Default|
 |:--|:--|:--|:--|
 |server|Database host. (NO INSTANCE HERE).|`string`|`.`|
-|user|Database username. (Can be set with domain as `r'DOMAIN\user'`).|`string`|`None`|
-|password|Password. Warning: this is plaintext. You should protect it.|`string`|`None`|
+|user|Database username. (Can be set with domain as `r'DOMAIN\user'`). Leave blank for Trusted connection.|`string`|`None`|
+|password|Password. Warning: this is plaintext. You should protect it. Leave blank for Trusted connection.|`string`|`None`|
 |database|Default database to connect to.|`string`|`None`|
 |timeout|Query timeout in seconds. 0 for unlimited.|`int`|`0`|
 |login_timeout|Login timeout in seconds. 0 for unlimited.|`int`|`60`|
