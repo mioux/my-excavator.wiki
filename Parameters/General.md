@@ -14,7 +14,7 @@ General options drives input and output files :
 |`quotechar`|Defines which character will be used to enclose values containing separator.|string|`"`|
 |`quote`|Defines when quotechar will be used. It is case-insensitive.|`minimal`, `nonnumeric`, `all` or `none`|`minimal`|
 |`end_line`|Defines lines separator.|string|`\n` (Un*x) or `\r\n` (Windows)|
-|`db_type`|Defines which driver my-excavator should use. Available options : `mysql`, `postgres`, `mssql`|string|`mysql`|
+|`db_type`|Defines which driver my-excavator should use. Available options : `mysql`, `postgres`, `mssql`, `sqlite`|string|`mysql`|
 
 ## Hooks behavior
 
