@@ -9,7 +9,7 @@ General options drives input and output files :
 |`prehooks`|Folder containing all scripts that will be executed BEFORE extraction. Scripts are executed in the same order your OS sorts files. Files must be executable to be launched (x mode in Un*x)|string|`hooks/prehook` (Un*x) or `hooks\prehook` (Windows)|
 |`posthooks`|Folder containing all scripts that will be executed AFTER extraction. Scripts are executed in the same order your OS sorts files. Files must be executable to be launched (x mode in Un*x)|string|`hooks/posthook` (Un*x) or `hooks\posthook` (Windows)|
 |`headers`|Defines if first line contains columns names.|boolean|True|
-|`output_format`|Defines `.csv` file format. See Available encoding for available formats. There is a script available to get the list at the end of the document.|boolean|True|
+|`output_format`|Defines `.csv` file format. See Available encoding for available formats. There is a script available to get the list at the end of the document.|string|`UTF-8`|
 |`separator`|Defines separator for `.csv`. It is defined as `;` by default, as it is the most used separator I had to use.|string|`;`|
 |`quotechar`|Defines which character will be used to enclose values containing separator.|string|`"`|
 |`quote`|Defines when quotechar will be used. It is case-insensitive.|`minimal`, `nonnumeric`, `all` or `none`|`minimal`|
