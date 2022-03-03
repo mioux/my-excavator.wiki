@@ -15,7 +15,7 @@ General options drives input and output files :
 |`quote`|Defines when quotechar will be used. It is case-insensitive.|`minimal`, `nonnumeric`, `all` or `none`|`minimal`|
 |`end_line`|Defines lines separator.|string|`\n` (Un*x) or `\r\n` (Windows)|
 |`db_type`|Defines which driver my-excavator should use. Available options : `mysql`, `postgres`, `mssql`, `sqlite`|string|`mysql`|
-|`stop_on_sql_error`|Should the script continue on SQL error ? You will get the "raw" error message.|boolean|`False`|
+|`stop_on_sql_error`|Should the script continue on SQL error ? You will get the "raw" error message.|boolean|False|
 
 ## Hooks behavior
 
