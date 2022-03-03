@@ -8,14 +8,14 @@ General options drives input and output files :
 |`data_out`|Folder where `.csv` files will be written.|string|`data/out` (Un*x) or `data\out` (Windows)|
 |`prehooks`|Folder containing all scripts that will be executed BEFORE extraction. Scripts are executed in the same order your OS sorts files. Files must be executable to be launched (x mode in Un*x)|string|`hooks/prehook` (Un*x) or `hooks\prehook` (Windows)|
 |`posthooks`|Folder containing all scripts that will be executed AFTER extraction. Scripts are executed in the same order your OS sorts files. Files must be executable to be launched (x mode in Un*x)|string|`hooks/posthook` (Un*x) or `hooks\posthook` (Windows)|
-|`headers`|Defines if first line contains columns names.|boolean|True|
+|`headers`|Defines if first line contains columns names.|boolean|`True`|
 |`output_format`|Defines `.csv` file format. See Available encoding for available formats. There is a script available to get the list at the end of the document.|string|`utf_8`|
 |`separator`|Defines separator for `.csv`. It is defined as `;` by default, as it is the most used separator I had to use.|string|`;`|
 |`quotechar`|Defines which character will be used to enclose values containing separator.|string|`"`|
 |`quote`|Defines when quotechar will be used. It is case-insensitive.|`minimal`, `nonnumeric`, `all` or `none`|`minimal`|
 |`end_line`|Defines lines separator.|string|`\n` (Un*x) or `\r\n` (Windows)|
 |`db_type`|Defines which driver my-excavator should use. Available options : `mysql`, `postgres`, `mssql`, `sqlite`|string|`mysql`|
-|`stop_on_sql_error`|Should the script continue on SQL error ? You will get the "raw" error message.|boolean|False|
+|`stop_on_sql_error`|Should the script continue on SQL error ? You will get the "raw" error message.|boolean|`False`|
 
 ## Hooks behavior
 
