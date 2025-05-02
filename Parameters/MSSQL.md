@@ -1,4 +1,4 @@
-# Postgres options
+# MSSQL options
 
 General.db_type must be set to `mssql`
 
