@@ -6,7 +6,7 @@ Database options drives the mssqloptions :
 
 |Option|Usage|Format|Default|
 |:--|:--|:--|:--|
-|server|Database host. Format : <host|ip>[\instance][,port]|`string`|`.`|
+|server|Database host. Format : <host\|ip>[\instance][,port]|`string`|`.`|
 |uid|Database username. Leave blank for Trusted connection.|`string`|`None`|
 |pwd|Password. Warning: this is plaintext. You should protect it. Leave blank for Trusted connection.|`string`|`None`|
 |Authentication|Authentication type in `SqlPassword`, `ActiveDirectoryPassword`, `ActiveDirectoryIntegrated`, `ActiveDirectoryInteractive`, `ActiveDirectoryMsi`, `ActiveDirectoryServicePrincipal`|`string`|`None`|
